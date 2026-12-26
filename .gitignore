@@ -1,0 +1,7 @@
+.env
+oauth2.json
+token.json
+private.json
+__pycache__/
+.venv/
+*.pyc

@@ -1,0 +1,3 @@
+yfpy
+google-genai
+python-dotenv
